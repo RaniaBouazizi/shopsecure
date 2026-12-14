@@ -1,1 +1,1 @@
-# shopsecure
+# shopsecureObjectif, Technologies prévues, Architecture, Avancement
