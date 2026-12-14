@@ -3,10 +3,10 @@
 Chaîne DevSecOps pour une plateforme e-commerce en microservices.
 
 ## Objectif
-Quand les développeurs modifient le code souvent, une ______ peut arriver en production.
-ShopSecure est une chaîne ______ qui vérifie automatiquement chaque modification du code :
+Quand les développeurs modifient le code souvent, une faille peut arriver en production.
+ShopSecure est une chaîne DevSecOps qui vérifie automatiquement chaque modification du code :
 secrets, qualité du code, librairies, images Docker et attaques web.
-Si une faille ______ est détectée, le déploiement est ______ et un ticket Jira est créé.
+Si une faille critique est détectée, le déploiement est bloqué et un ticket Jira est créé.
 Sinon, l'application est déployée automatiquement sur Kubernetes.
 
 ## Technologies prévues
